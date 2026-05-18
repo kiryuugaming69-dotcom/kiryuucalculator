@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kiryuu Engineering Calculator</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h1>Kiryuu Engineering Calculator</h1>
+
+    <div>
+        <a href="#" onclick="showSection('home')">Home</a>
+        <a href="#" onclick="showSection('calculators')">Calculators</a>
+        <a href="#" onclick="showSection('about')">About</a>
+        <a href="#" onclick="showSection('contact')">Contact</a>
+    </div>
+</div>
+
+<div class="main-content">
+
+<!-- HOME -->
+<div id="home-section" class="section">
+    <div class="center">
+        <div class="container">
+
+            <h1>Kiryuu Engineering Calculator</h1>
+
+            <p class="subtitle">
+                Accurate financial and mathematical computation
+                with step-by-step learning support
+            </p>
+
+            <button onclick="showSection('calculators')">
+                Launch System
+            </button>
+
+        </div>
+    </div>
+</div>
+
+<!-- CALCULATORS -->
+<div id="calculators-section" class="section hidden">
+
+<div class="app">
+
+<!-- MENU -->
+<div id="menu" class="page">
+
+    <h1>Select Calculator</h1>
+
+    <p class="section-desc">
+        Choose a module to begin your calculation
+    </p>
+
+    <div class="grid">
+
+        <!-- Depreciation -->
+        <div class="card" onclick="openCalc('depreciation')">
+            <div class="card-icon">D</div>
+
+            <h3>Depreciation Calculator</h3>
+
+            <p>
+                Calculate asset depreciation using
+                Straight Line Method, Sinking Fund,
+                Declining Balance, and Double Declining
+                Balance methods.
+            </p>
+
+            <div class="card-arrow">
+                Open Calculator
+            </div>
+        </div>
+
+        <!-- Interest -->
+        <div class="card" onclick="openCalc('interest')">
+            <div class="card-icon">I</div>
+
+            <h3>Interest Calculator</h3>
+
+            <p>
+                Compute simple and compound interest
+                with detailed step-by-step solutions
+                and formula breakdowns.
+            </p>
+
+            <div class="card-arrow">
+                Open Calculator
+            </div>
+        </div>
+
+        <!-- Limits -->
+        <div class="card" onclick="openCalc('limits')">
+            <div class="card-icon">L</div>
+
+            <h3>Limits Calculator</h3>
+
+            <p>
+                Solve limit problems using direct
+                substitution, factoring, and
+                trigonometric identities.
+            </p>
+
+            <div class="card-arrow">
+                Open Calculator
+            </div>
+        </div>
+
+        <!-- Ordinary Annuity -->
+        <div class="card" onclick="openCalc('annuity')">
+            <div class="card-icon">A</div>
+
+            <h3>Ordinary Annuity Calculator</h3>
+
+            <p>
+                Calculate future value and present
+                value of ordinary annuities with
+                step-by-step learning support.
+            </p>
+
+            <div class="card-arrow">
+                Open Calculator
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- CALCULATOR VIEW -->
+<div id="calculatorView" class="page hidden">
+
+    <button class="back-btn" onclick="goBack()">
+        ← Back
+    </button>
+
+    <h2 id="calcTitle"></h2>
+
+    <div id="inputs"></div>
+    <div id="stepsContainer"></div>
+
+</div>
+
+</div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact-section" class="section hidden">
+
+    <div class="page">
+
+        <h1>Contact</h1>
+
+        <p>
+            For questions, feedback, or academic concerns
+            regarding Kiryuu Engineering Calculator,
+            please contact:
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+            kiryuugaming0209@gmail.com
+        </p>
+
+    </div>
+
+</div>
+
+<!-- ABOUT -->
+<div id="about-section" class="section hidden">
+
+    <div class="page">
+
+        <h1>About</h1>
+
+        <p>
+            Kiryuu Engineering Calculator is a web-based
+            learning and calculation system developed to
+            provide accurate mathematical solutions with
+            step-by-step explanations for engineering students.
+        </p>
+
+        <p>
+            The system focuses on solving common student
+            problems such as ad distractions in learning tools,
+            high mobile data consumption, and inaccuracies
+            in AI-generated mathematical solutions.
+        </p>
+
+        <p>
+            It supports financial mathematics and calculus
+            problem solving while helping students verify
+            and understand each solution process.
+        </p>
+
+    </div>
+
+</div>
+
+</div>
+
+<!-- SCRIPTS -->
+<script src="app.js"></script>
+<script src="depreciation.js"></script>
+<script src="interest.js"></script>
+<script src="limit.js"></script>
+<script src="ordinaryannuity.js"></script>
+
+</body>
+</html>
